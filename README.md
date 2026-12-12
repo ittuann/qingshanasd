@@ -4,8 +4,9 @@
 > 访问 青衫 Neuro 网站: <https://qingshanasd.cn>
 
 [![CI][ci-img]][ci-url]
-[![CDN][cdn-img]][cdn-url]
 [![License][license-img]][license-url]
+[![CDN][cdn-img]][cdn-url]
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/ittuann/qingshanasd)
 
 [ci-img]: https://img.shields.io/github/actions/workflow/status/ittuann/qingshanasd/CI.yml?branch=main&label=Build%20Status&logo=refinedgithub
 [ci-url]: https://github.com/ittuann/qingshanasd
