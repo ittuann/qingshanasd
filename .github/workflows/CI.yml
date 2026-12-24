@@ -41,7 +41,7 @@ jobs:
           restore-keys: ${{ runner.os }}-nextjs-${{ hashFiles('**/pnpm-lock.yaml') }}-
 
       - name: Format
-        run: pnpm format
+        run: pnpm format:check
 
       - name: Lint
         run: pnpm lint

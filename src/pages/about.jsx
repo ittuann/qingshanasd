@@ -14,7 +14,7 @@ const contributors = [
     role: <FormattedMessage id="About.contributorFounder" />,
     icon: "/assets/img/qingshan_150.png",
     link: "#",
-    email: "qingshan.aspire@gmail.com",
+    email: "qingshan.aspie@gmail.com",
     alternateName: "",
   },
   {
@@ -179,7 +179,7 @@ function About() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "青衫 Neuro",
-    alternateName: "青衫 Aspire",
+    alternateName: "青衫 Aspie",
     description: "致力于神经多元的科普、资讯、资源",
     slogan: "为神经多元群体提供支持",
     keywords: "ADHD, ASD",

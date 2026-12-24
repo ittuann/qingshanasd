@@ -88,7 +88,7 @@ jobs:
 
       - name: Push Commit
         if: steps.prepare_deploy.outputs.has_changes == 'true'
-        uses: ad-m/github-push-action@master
+        uses: ad-m/github-push-action@v1
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           branch: dist
