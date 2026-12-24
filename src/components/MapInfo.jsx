@@ -104,7 +104,7 @@ class MapInfo extends Component {
           <div
             key={areaIndex}
             id={areaData.area}
-            className="rounded-xl bg-white p-8 shadow-lg transition-all duration-300 hover:shadow-xl"
+            className="scroll-mt-24 rounded-xl bg-white p-8 shadow-lg transition-all duration-300 hover:shadow-xl"
           >
             <h2 className="border-secondary/50 mb-8 border-b-2 pb-2 text-2xl font-bold text-gray-900">
               {areaData.area}

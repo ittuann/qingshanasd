@@ -33,7 +33,12 @@ export function transformMedicalData(medicalData) {
       name: areaData.area,
       hospitals: areaData.hospitals.length,
       doctors: areaData.hospitals.reduce(
-        (sum, hospital) => sum + hospital.doctors.length,
+        (sum, hospital) =>
+          sum +
+          hospital.doctors.filter(
+            (doctor) =>
+              typeof doctor.name === "string" && doctor.name.trim() !== "",
+          ).length,
         0,
       ),
       type: type,

@@ -1,8 +1,23 @@
 import React, { Component } from "react";
-import * as echarts from "echarts";
+import * as echarts from "echarts/core";
+import { MapChart as EChartsMapChart } from "echarts/charts";
+import {
+  TitleComponent,
+  TooltipComponent,
+  VisualMapPiecewiseComponent,
+} from "echarts/components";
+import { CanvasRenderer } from "echarts/renderers";
 import { transformMedicalData } from "@/utils/dataTransform";
 import chinaGeoJson from "@/_data/chinaGeoJson.json"; // https://github.com/BarbarossaWang/cn-atlas
 import { MedicalDataContext } from "@/context/MedicalDataContext";
+
+echarts.use([
+  EChartsMapChart,
+  TitleComponent,
+  TooltipComponent,
+  VisualMapPiecewiseComponent,
+  CanvasRenderer,
+]);
 
 class MapChart extends Component {
   static contextType = MedicalDataContext;

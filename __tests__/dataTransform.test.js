@@ -68,4 +68,33 @@ describe("transformMedicalData Unit Testing", () => {
     const result = transformMedicalData([]);
     expect(result).toEqual([]);
   });
+
+  test("Only count doctors with non-empty names", () => {
+    const mockMedicalData = [
+      {
+        area: "省份D",
+        hospitals: [
+          {
+            name: "就诊故事",
+            doctors: [
+              { name: "", capacity: ["ADHD", "ASD"] },
+              { name: "   ", capacity: ["ADHD"] },
+              { name: "张医生", capacity: ["ADHD"] },
+            ],
+          },
+        ],
+      },
+    ];
+
+    const result = transformMedicalData(mockMedicalData);
+
+    expect(result).toEqual([
+      {
+        name: "省份D",
+        hospitals: 1,
+        doctors: 1,
+        type: 1,
+      },
+    ]);
+  });
 });
